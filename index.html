@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Will You Be My Galentine?</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Dancing+Script:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Fredoka', sans-serif;
+        overflow: hidden; /* Prevent scrolling for the immersive feel */
+        touch-action: manipulation;
+      }
+      .font-handwriting {
+        font-family: 'Dancing Script', cursive;
+      }
+      /* Custom sticker shadow utility */
+      .sticker-shadow {
+        box-shadow: 4px 4px 0px 0px rgba(0,0,0,1);
+      }
+      .sticker-shadow-sm {
+        box-shadow: 2px 2px 0px 0px rgba(0,0,0,1);
+      }
+      .sticker-text-stroke {
+        -webkit-text-stroke: 1.5px black; 
+        paint-order: stroke fill;
+      }
+      /* Wood texture pattern */
+      .bg-wood {
+        background-color: #d4a373;
+        background-image: repeating-linear-gradient(45deg, rgba(0,0,0,0.05) 0px, rgba(0,0,0,0.05) 2px, transparent 2px, transparent 10px);
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'candy-pink': '#FF8FAB',
+              'candy-lilac': '#D4A5FF',
+              'candy-mint': '#A5F3E7',
+              'candy-yellow': '#FFF59D',
+              'candy-blue': '#90E0EF',
+              'night-bg': '#2C1A4D',
+              'night-accent': '#FFD700',
+              'paper': '#fdfbf7',
+            },
+            animation: {
+              'spin-slow': 'spin 3s linear infinite',
+              'bounce-wild': 'bounce 0.5s infinite',
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "framer-motion": "https://esm.sh/framer-motion@^12.26.2",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "canvas-confetti": "https://esm.sh/canvas-confetti@^1.9.4"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-candy-lilac text-black antialiased h-screen w-screen overflow-hidden selection:bg-candy-pink">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
